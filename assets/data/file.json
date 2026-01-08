@@ -1,0 +1,337 @@
+{
+  "recommended": [
+    {
+      "id": 1,
+      "title": "UPSC",
+      "description": "Union Public Service Commission (UPSC) is India's premier central recruiting agency responsible for appointments to and examinations for All India services and group A & B of central services. UPSC conducts Civil Services Examination, Engineering Services Examination, Combined Medical Services Examination, Indian Forest Service Examination, National Defence Academy Examination, Combined Defence Services Examination, and other recruitment exams. The Civil Services Exam, commonly called IAS exam, is one of the toughest competitive exams in India. Candidates are tested in three stages: Preliminary, Mains, and Personality Test (Interview). UPSC ensures a merit-based, transparent recruitment process. The exam covers subjects like History, Geography, Polity, Economy, Environment, Science & Technology, and Current Affairs. It demands dedication, consistency, and smart preparation strategies. Many aspirants spend 1-2 years preparing seriously. Success in UPSC can lead to administrative positions like IAS, IPS, IFS, and other prestigious roles. Preparation involves reading standard books, practicing previous year papers, and staying updated with current affairs daily.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Tirumala_090615.jpg",
+      "skills": [
+        {
+          "title": "Administration",
+          "description": "Administration is the process of managing resources, people, and operations efficiently to achieve organizational goals. It involves planning, organizing, staffing, directing, and controlling activities within a system. Effective administration ensures smooth functioning of government departments, offices, and institutions. It includes decision-making, coordination, and supervision of personnel and tasks. Administrative skills are crucial for policy implementation, maintaining law and order, and delivering public services. Leadership, problem-solving, and communication are key components. Administrators must adapt to changing situations, manage conflicts, and optimize performance. They are responsible for budget planning, resource allocation, and monitoring outcomes. Ethics, transparency, and accountability are essential in administration. Strong administrative capabilities directly impact the efficiency, effectiveness, and reputation of any organization or governmental body.",
+          "level": [
+            {
+              "name": "Easy",
+              "questions": [
+                {
+                  "question": "What is administration?",
+                  "options": [
+                    "Managing people and resources",
+                    "Only office work",
+                    "Political campaigning",
+                    "Judicial process"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "question": "Which is a key function of administration?",
+                  "options": ["Planning", "Dancing", "Singing", "Painting"],
+                  "answer": 0
+                },
+                {
+                  "question": "Administration mainly focuses on?",
+                  "options": [
+                    "Efficiency",
+                    "Entertainment",
+                    "Sports",
+                    "Cinema"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "question": "Who is responsible for policy implementation?",
+                  "options": [
+                    "Administrators",
+                    "Actors",
+                    "Teachers",
+                    "Doctors"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "question": "Public administration deals with?",
+                  "options": [
+                    "Government activities",
+                    "Private business only",
+                    "Personal work",
+                    "Entertainment industry"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "question": "Which skill is essential for administrators?",
+                  "options": ["Leadership", "Painting", "Dancing", "Singing"],
+                  "answer": 0
+                },
+                {
+                  "question": "Administration helps in?",
+                  "options": [
+                    "Achieving organizational goals",
+                    "Wasting time",
+                    "Avoiding responsibility",
+                    "Delaying work"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "question": "Which of the following is part of administration?",
+                  "options": [
+                    "Decision making",
+                    "Gaming",
+                    "Cooking",
+                    "Shopping"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "question": "Administration ensures?",
+                  "options": ["Coordination", "Confusion", "Conflict", "Chaos"],
+                  "answer": 0
+                },
+                {
+                  "question": "Public administration works under?",
+                  "options": [
+                    "Government",
+                    "Cinema",
+                    "Sports clubs",
+                    "Music industry"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "question": "Which is an administrative value?",
+                  "options": [
+                    "Accountability",
+                    "Greed",
+                    "Negligence",
+                    "Corruption"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "question": "Administration helps in service delivery to?",
+                  "options": ["Citizens", "Actors", "Players", "Artists"],
+                  "answer": 0
+                },
+                {
+                  "question": "Which is a core administrative function?",
+                  "options": ["Organizing", "Dancing", "Drawing", "Singing"],
+                  "answer": 0
+                },
+                {
+                  "question": "Administration is important for?",
+                  "options": [
+                    "Good governance",
+                    "Entertainment",
+                    "Fashion",
+                    "Sports"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "question": "Which level handles policy execution?",
+                  "options": [
+                    "Administrative level",
+                    "Entertainment level",
+                    "Sports level",
+                    "Media level"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "question": "Administration requires?",
+                  "options": [
+                    "Discipline",
+                    "Carelessness",
+                    "Irresponsibility",
+                    "Negligence"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "question": "Which is an administrative role?",
+                  "options": ["Supervision", "Singing", "Dancing", "Acting"],
+                  "answer": 0
+                },
+                {
+                  "question": "Administration ensures effective use of?",
+                  "options": [
+                    "Resources",
+                    "Money only",
+                    "Time only",
+                    "People only"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "question": "Which quality is required in administrators?",
+                  "options": ["Integrity", "Greed", "Bias", "Carelessness"],
+                  "answer": 0
+                },
+                {
+                  "question": "Administration supports?",
+                  "options": [
+                    "Policy implementation",
+                    "Film making",
+                    "Sports coaching",
+                    "Music production"
+                  ],
+                  "answer": 0
+                }
+              ]
+            },
+            {
+              "name": "Medium",
+              "questions": []
+            },
+            {
+              "name": "Hard",
+              "questions": []
+            }
+          ]
+        },
+        {
+          "title": "Policy Making",
+          "description": "Understanding and creating policies",
+          "level": [
+            {
+              "name": "Easy",
+              "questions": []
+            },
+            {
+              "name": "Medium",
+              "questions": []
+            },
+            {
+              "name": "Hard",
+              "questions": []
+            }
+          ]
+        },
+        {
+          "title": "Current Affairs",
+          "description": "Staying updated with national and global news",
+          "level": [
+            {
+              "name": "Easy",
+              "questions": []
+            },
+            {
+              "name": "Medium",
+              "questions": []
+            },
+            {
+              "name": "Hard",
+              "questions": []
+            }
+          ]
+        },
+        {
+          "title": "Leadership",
+          "description": "Leading teams and decision making",
+          "level": [
+            {
+              "name": "Easy",
+              "questions": []
+            },
+            {
+              "name": "Medium",
+              "questions": []
+            },
+            {
+              "name": "Hard",
+              "questions": []
+            }
+          ]
+        },
+        {
+          "title": "Decision Making",
+          "description": "Analyzing situations and making effective decisions",
+          "level": [
+            {
+              "name": "Easy",
+              "questions": []
+            },
+            {
+              "name": "Medium",
+              "questions": []
+            },
+            {
+              "name": "Hard",
+              "questions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "APPSC",
+      "description": "Andhra Pradesh Public Service Commission preparation",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Tirumala_090615.jpg",
+      "skills": ["State Governance", "Economics", "History"]
+    },
+ 
+    {
+      "id": 3,
+      "title": "History",
+      "description": "Indian History subject for UPSC",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Tirumala_090615.jpg",
+      "skills": ["Ancient India", "Medieval India", "Modern India"]
+    },
+    {
+      "id": 4,
+      "title": "Geography",
+      "description": "World Geography subject",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Tirumala_090615.jpg",
+      "skills": [
+        "Physical Geography",
+        "Human Geography",
+        "Environmental Studies"
+      ]
+    }
+ ,
+    {
+      "id": 5,
+      "title": "Indian Polity",
+      "description": "Explanation of Indian Constitution",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Tirumala_090615.jpg",
+      "skills": [
+        "Fundamental Rights",
+        "Directive Principles",
+        "Parliamentary System"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Economy",
+      "description": "Economic concepts and theories",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Tirumala_090615.jpg",
+      "skills": ["GDP", "Monetary Policy", "Fiscal Policy"]
+    }
+  ,
+    {
+      "id": 7,
+      "title": "Fundamental Rights",
+      "description": "Part III of Indian Constitution",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Tirumala_090615.jpg",
+      "skills": [
+        "Right to Equality",
+        "Right to Freedom",
+        "Right against Exploitation"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Directive Principles",
+      "description": "Guidelines for state policy",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Tirumala_090615.jpg",
+      "skills": [
+        "Social Welfare",
+        "Economic Justice",
+        "Environmental Protection"
+      ]
+    }
+   
+  ]
+}
